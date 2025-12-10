@@ -1,0 +1,5 @@
+{
+  "name": "K40 Web Controller",
+  "description": "A modern web interface for controlling K40 Laser Cutters via K40 Whisperer, featuring manual jogging, file management, and AI-powered material settings assistance.",
+  "requestFramePermissions": []
+}

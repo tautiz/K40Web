@@ -1,0 +1,4 @@
+flask==3.0.0
+flask-cors==4.0.0
+pyusb==1.2.1
+# Add any other K40 specific libs here
